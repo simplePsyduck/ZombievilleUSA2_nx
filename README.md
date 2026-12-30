@@ -11,8 +11,6 @@ AmateurSurgeon3_nx / AmateurSurgeon4_nx.
 **It ships no game code and no game data.** You supply the APK of a copy you
 own.
 
-## Status: complete draft, NOT yet built or run on a console
-
 See `NOTES.md`. The Mono JIT arena, the store-fault emulation, Mono's
 cache-flush hook and Boehm GC bridge, the Java layer (about 330 answers), saved
 data, touch/pad input and the Unity start-up are in, taken from the Crossy Road
